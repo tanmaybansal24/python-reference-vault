@@ -1,0 +1,20 @@
+# if __name__ == __main__: (this script can be imported OR run standalone)
+# Functions and classes in the module can be reused without main block of code executing
+# Good practice (code is modular,
+#                helps readibility,
+#                leaves no global variables,
+#                avoid unintended execution)
+
+#                Ex. library = import library for functionality
+#                When running library directly, display a help page
+
+def favorite_food(food):
+          print(f"Your favorite food is {food}")
+          
+def main():
+          print("This is script1")
+          favorite_food("pizza")
+          print("Goodbye!")
+          
+if __name__ == '__main__':
+          main()

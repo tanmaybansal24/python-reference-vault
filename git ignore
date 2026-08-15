@@ -1,0 +1,8 @@
+# Ignore virtual environments
+# venv/
+# .venv/
+# env/
+
+# Ignore internal package caches
+# __pycache__/
+# *.pyc
